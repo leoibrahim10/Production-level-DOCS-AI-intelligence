@@ -1,0 +1,23 @@
+MASTER SERVICES AGREEMENT (MSA) - VERSION 1.0
+
+Agreement ID: MSA-2026-019
+Date of Execution: March 1, 2026
+Client: Acme Co., 123 Market Street, Floor 4, San Francisco, CA 94105 (Contact: Elena Rostova, Chief Procurement Officer)
+Service Provider: Summit Technologies LLC, 345 Innovation Way, Suite 200, Denver, CO 80202 (Contact: David Kim, Managing Director)
+
+1. SCOPE OF SERVICES
+Provider shall deliver Cloud Migration Services, Security Assessment, and Data Integration & ETL Pipelines as detailed in Statement of Work #1.
+
+2. FEES AND PAYMENT TERMS
+Total Contract Ceiling: USD $120,000.
+Invoices shall be submitted monthly and are payable Net 30 days from invoice date.
+Late payments accrue interest at 1.5% per month.
+
+3. SERVICE LEVEL AGREEMENT (SLA)
+Provider guarantees 99.9% platform uptime during production operations. Critical Severity-1 incidents require an initial response within 2 hours.
+
+4. LIABILITY CAP
+Provider's aggregate liability under this Agreement shall not exceed the total fees paid by Client in the preceding 12 months (capped at USD $120,000).
+
+5. TERMINATION
+Either party may terminate for convenience with 60 days prior written notice, or immediately upon material breach uncured for 15 days after written notice.

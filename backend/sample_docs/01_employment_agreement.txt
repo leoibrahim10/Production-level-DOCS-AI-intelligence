@@ -1,0 +1,22 @@
+EMPLOYMENT AGREEMENT
+
+Effective Date: January 15, 2026
+Between: Summit Technologies LLC ("Employer"), located at 345 Innovation Way, Suite 200, Denver, CO 80202
+And: Priya Nair ("Employee"), residing at 742 Pinecrest Avenue, Austin, TX 78701
+
+1. POSITION AND COMPENSATION
+The Employee shall serve as Senior Machine Learning Engineer reporting to Marcus Vance, VP of Engineering.
+Base Salary: USD $165,000 per annum, payable bi-weekly.
+Signing Bonus: USD $15,000 payable within 30 days of the Effective Date, subject to full repayment if the Employee voluntarily resigns within 12 months.
+
+2. TERM AND PROBATION
+Employment begins on January 15, 2026 with a 90-day evaluation period ending April 15, 2026.
+
+3. CONFIDENTIALITY AND INTELLECTUAL PROPERTY
+All inventions, source code, models, and trade secrets developed during employment belong exclusively to Summit Technologies LLC. Confidentiality obligations survive termination for a period of five (5) years.
+
+4. TERMINATION AND NOTICE
+Either party may terminate this Agreement with thirty (30) days written notice. Upon termination without cause, Employer will provide four (4) weeks of severance pay.
+
+5. NON-SOLICITATION
+For twelve (12) months following termination, Employee shall not directly solicit Employer's enterprise clients or engineering personnel.

@@ -1,0 +1,21 @@
+ACME CO. — Q2 2026 ENTERPRISE SECURITY & AI GOVERNANCE POLICY
+
+Policy Code: SEC-AI-2026-04
+Effective Date: April 1, 2026
+Policy Owner: Maya Lin, Chief Information Security Officer (CISO)
+Review Deadline: October 1, 2026
+
+1. PURPOSE
+This policy establishes mandatory controls for handling confidential client documents, PII, and third-party AI model APIs across Acme Co.
+
+2. DATA CLASSIFICATION & ENCRYPTION
+All uploaded contracts, invoices, and HR records are classified as Confidential. Data at rest must be encrypted with AES-256, and data in transit must use TLS 1.3.
+
+3. AI MODEL USAGE RESTRICTIONS
+Customer documents must never be used to train public third-party foundation models. API credentials must be stored strictly in server-side environment variables and rotated every 90 days.
+
+4. INCIDENT REPORTING DEADLINE
+Any suspected unauthorized access or data exposure must be reported to security@acmeco.example within 4 hours of discovery.
+
+5. COMPLIANCE PENALTIES
+Violations of this policy may result in revocation of API access and disciplinary review.

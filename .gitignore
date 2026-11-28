@@ -1,0 +1,33 @@
+# Environment variables & API keys (keep backend/.env.example tracked)
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Python virtual environment & caches
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+backend/.pytest_cache/
+.pytest_cache/
+
+# Local SQLite database files
+backend/documind.db
+backend/documind.db-shm
+backend/documind.db-wal
+*.db
+
+# Runtime uploaded documents & FAISS vector indexes
+backend/uploads/
+backend/vector_store/
+
+# Frontend dependencies & production build
+frontend/node_modules/
+frontend/dist/
+
+# Logs & OS/Editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
